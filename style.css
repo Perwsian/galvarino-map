@@ -1,0 +1,17 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+#map{
+    height:90vh;
+    width:100%;
+}
